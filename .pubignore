@@ -1,0 +1,19 @@
+.DS_Store
+.dart_tool/
+.idea/
+*.iml
+/build/
+/pubspec.lock
+.flutter-plugins-dependencies
+example/build/
+example/.dart_tool/
+example/pubspec.lock
+example/android/.gradle/
+example/android/local.properties
+example/ios/Flutter/ephemeral/
+example/ios/Pods/
+example/ios/.symlinks/
+
+# Repository tooling.
+.github/
+CONTRIBUTING.md

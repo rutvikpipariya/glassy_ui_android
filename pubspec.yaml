@@ -1,0 +1,42 @@
+name: glassy_ui_android
+description: >-
+  Liquid Glass components for Android in Flutter, fully customizable from one
+  theme. The companion of glassy_ui_ios, safe to use side by side.
+version: 0.1.0
+homepage: https://github.com/rutvikpipariya/glassy_ui_android
+repository: https://github.com/rutvikpipariya/glassy_ui_android
+issue_tracker: https://github.com/rutvikpipariya/glassy_ui_android/issues
+documentation: https://github.com/rutvikpipariya/glassy_ui_android#readme
+
+topics:
+  - android
+  - liquid-glass
+  - glassmorphism
+  - ui
+  - widget
+
+screenshots:
+  - description: Components on Android with the Liquid Glass shader.
+    path: screenshots/components.png
+  - description: Customizing the theme and per-widget styles, light mode.
+    path: screenshots/customize_light.png
+  - description: The same screen in dark mode with a serif font.
+    path: screenshots/customize_dark.png
+
+environment:
+  sdk: ^3.13.0
+  flutter: '>=3.47.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_ui: ^1.1.7
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  shaders:
+    - shaders/liquid_glass.frag

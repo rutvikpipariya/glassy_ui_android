@@ -1,6 +1,7 @@
 import 'package:cupertino_ui/cupertino_ui.dart';
 
 import 'package:glassy_ui_android/src/liquid_glass/liquid_glass.dart';
+import 'package:glassy_ui_android/src/theme/glass_android_icons.dart';
 import 'package:glassy_ui_android/src/theme/glass_android_styles.dart';
 
 /// The colors every glassy_ui_android widget is drawn with.
@@ -247,6 +248,7 @@ class GlassAndroidThemeData {
     this.sheet,
     this.toast,
     this.picker,
+    this.icons = const GlassAndroidIcons(),
   });
 
   /// Forces light or dark. `null` follows the app's theme.
@@ -328,6 +330,10 @@ class GlassAndroidThemeData {
   /// Default style of pickers.
   final GlassAndroidPickerStyle? picker;
 
+  /// The icons widgets draw themselves: chevrons, checkmarks, stepper and
+  /// search icons.
+  final GlassAndroidIcons icons;
+
   /// Returns a copy with the given fields replaced.
   GlassAndroidThemeData copyWith({
     Brightness? brightness,
@@ -356,6 +362,7 @@ class GlassAndroidThemeData {
     GlassAndroidSheetStyle? sheet,
     GlassAndroidToastStyle? toast,
     GlassAndroidPickerStyle? picker,
+    GlassAndroidIcons? icons,
   }) {
     return GlassAndroidThemeData(
       brightness: brightness ?? this.brightness,
@@ -384,6 +391,7 @@ class GlassAndroidThemeData {
       sheet: sheet ?? this.sheet,
       toast: toast ?? this.toast,
       picker: picker ?? this.picker,
+      icons: icons ?? this.icons,
     );
   }
 
@@ -415,7 +423,8 @@ class GlassAndroidThemeData {
       other.dialog == dialog &&
       other.sheet == sheet &&
       other.toast == toast &&
-      other.picker == picker;
+      other.picker == picker &&
+      other.icons == icons;
 
   @override
   int get hashCode => Object.hashAll([
@@ -445,6 +454,7 @@ class GlassAndroidThemeData {
     sheet,
     toast,
     picker,
+    icons,
   ]);
 }
 

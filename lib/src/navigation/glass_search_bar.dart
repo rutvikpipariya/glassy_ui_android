@@ -121,7 +121,7 @@ class _GlassSearchBarState extends State<GlassAndroidSearchBar> {
                 children: [
                   const SizedBox(width: 14),
                   Icon(
-                    CupertinoIcons.search,
+                    GlassAndroidTheme.of(context).icons.search,
                     size: 19,
                     color: s.iconColor ?? palette.secondaryLabel,
                   ),
@@ -157,7 +157,7 @@ class _GlassSearchBarState extends State<GlassAndroidSearchBar> {
                       child: Padding(
                         padding: const .symmetric(horizontal: 12),
                         child: Icon(
-                          CupertinoIcons.xmark_circle_fill,
+                          GlassAndroidTheme.of(context).icons.clear,
                           size: 18,
                           color: s.clearButtonColor ?? palette.tertiaryLabel,
                         ),
@@ -177,7 +177,7 @@ class _GlassSearchBarState extends State<GlassAndroidSearchBar> {
               ? Padding(
                   padding: const .only(left: 10),
                   child: GlassAndroidIconButton(
-                    icon: CupertinoIcons.xmark,
+                    icon: GlassAndroidTheme.of(context).icons.close,
                     semanticLabel: 'Close search',
                     size: h,
                     iconSize: 17,

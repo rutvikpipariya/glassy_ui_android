@@ -155,6 +155,31 @@ visible; an opaque one gives a solid button or panel.
 Every style has `copyWith` and `merge`, and `GlassAndroidThemeData` has
 `copyWith`.
 
+### Icons
+
+The icons the widgets draw themselves come from `GlassAndroidThemeData.icons`,
+so you can swap in your own icon set, for example Material icons:
+
+```dart
+GlassAndroidThemeData(
+  icons: GlassAndroidIcons(
+    back: Icons.arrow_back,
+    disclosure: Icons.chevron_right,
+    checkmark: Icons.check,
+  ),
+)
+```
+
+| Field | Used by |
+| --- | --- |
+| `back` | `GlassAndroidBackButton`, submenu back row |
+| `disclosure` | List tile and submenu chevrons |
+| `checkmark` | Checkbox, selected menu row, picker done button |
+| `increment`, `decrement` | `GlassAndroidStepper` |
+| `search`, `clear`, `close` | `GlassAndroidSearchBar`; `close` is also the picker's cancel button |
+
+Icons you pass in yourself, such as tab or button icons, are never changed.
+
 ## Components
 
 **Buttons:** `GlassAndroidButton` (variants `glass`, `glassProminent`,

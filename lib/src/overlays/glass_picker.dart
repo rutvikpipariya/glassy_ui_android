@@ -93,7 +93,7 @@ class _PickerFrame extends StatelessWidget {
             child: Row(
               children: [
                 GlassAndroidIconButton(
-                  icon: CupertinoIcons.xmark,
+                  icon: GlassAndroidTheme.of(context).icons.close,
                   semanticLabel: 'Close',
                   iconSize: 17,
                   color: style.cancelColor,
@@ -113,7 +113,7 @@ class _PickerFrame extends StatelessWidget {
                   ),
                 ),
                 GlassAndroidIconButton(
-                  icon: CupertinoIcons.checkmark_alt,
+                  icon: GlassAndroidTheme.of(context).icons.checkmark,
                   semanticLabel: 'Done',
                   iconSize: 20,
                   color: style.confirmColor ?? palette.accent,

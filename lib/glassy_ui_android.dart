@@ -31,5 +31,6 @@ export 'package:glassy_ui_android/src/overlays/glass_alert.dart';
 export 'package:glassy_ui_android/src/overlays/glass_bottom_sheet.dart';
 export 'package:glassy_ui_android/src/overlays/glass_picker.dart';
 export 'package:glassy_ui_android/src/overlays/glass_toast.dart';
+export 'package:glassy_ui_android/src/theme/glass_android_icons.dart';
 export 'package:glassy_ui_android/src/theme/glass_android_styles.dart';
 export 'package:glassy_ui_android/src/theme/glass_android_theme.dart';

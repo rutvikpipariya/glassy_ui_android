@@ -328,7 +328,7 @@ class _MenuRow extends StatelessWidget {
           context,
           palette: palette,
           leading: Icon(
-            CupertinoIcons.chevron_back,
+            GlassAndroidTheme.of(context).icons.back,
             size: 17,
             color: style.foregroundColor ?? palette.label,
           ),
@@ -355,7 +355,11 @@ class _MenuRow extends StatelessWidget {
       context,
       palette: palette,
       leading: item.checked
-          ? Icon(CupertinoIcons.checkmark_alt, size: 19, color: color)
+          ? Icon(
+              GlassAndroidTheme.of(context).icons.checkmark,
+              size: 19,
+              color: color,
+            )
           : item.icon != null
           ? Icon(item.icon, size: 19, color: color)
           : null,
@@ -364,7 +368,7 @@ class _MenuRow extends StatelessWidget {
       color: color,
       trailing: item.hasSubmenu
           ? Icon(
-              CupertinoIcons.chevron_forward,
+              GlassAndroidTheme.of(context).icons.disclosure,
               size: 14,
               color: palette.secondaryLabel,
             )

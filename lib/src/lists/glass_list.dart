@@ -307,7 +307,7 @@ class _GlassListTileState extends State<GlassAndroidListTile> {
                 Padding(
                   padding: const .only(left: 8),
                   child: Icon(
-                    CupertinoIcons.chevron_forward,
+                    GlassAndroidTheme.of(context).icons.disclosure,
                     size: 16,
                     color: s.chevronColor ?? palette.tertiaryLabel,
                   ),
@@ -372,7 +372,7 @@ class _GlassDisclosureTileState extends State<GlassAndroidDisclosureTile> {
             duration: const Duration(milliseconds: 260),
             curve: Curves.easeOutCubic,
             child: Icon(
-              CupertinoIcons.chevron_forward,
+              GlassAndroidTheme.of(context).icons.disclosure,
               size: 16,
               color: s.chevronColor ?? palette.accent,
             ),

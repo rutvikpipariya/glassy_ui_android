@@ -1,3 +1,10 @@
+## 0.1.1
+
+* Icons are customizable too: `GlassAndroidThemeData.icons` takes a
+  `GlassAndroidIcons` with the back, disclosure, checkmark, stepper, search,
+  clear and close icons, so every built-in icon can follow your icon set.
+  Defaults are unchanged.
+
 ## 0.1.0
 
 First release: Liquid Glass components for Android, the companion of

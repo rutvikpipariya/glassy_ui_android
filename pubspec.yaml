@@ -2,7 +2,7 @@ name: glassy_ui_android
 description: >-
   Liquid Glass components for Android in Flutter, fully customizable from one
   theme. The companion of glassy_ui_ios, safe to use side by side.
-version: 0.1.0
+version: 0.1.1
 homepage: https://github.com/rutvikpipariya/glassy_ui_android
 repository: https://github.com/rutvikpipariya/glassy_ui_android
 issue_tracker: https://github.com/rutvikpipariya/glassy_ui_android/issues

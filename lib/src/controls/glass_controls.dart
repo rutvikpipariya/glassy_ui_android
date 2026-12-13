@@ -103,7 +103,9 @@ class _GlassStepperState extends State<GlassAndroidStepper> {
                   : const Color(0x00000000),
             ),
             child: Icon(
-              dir < 0 ? CupertinoIcons.minus : CupertinoIcons.plus,
+              dir < 0
+                  ? GlassAndroidTheme.of(context).icons.decrement
+                  : GlassAndroidTheme.of(context).icons.increment,
               size: style.iconSize ?? 19,
               color: enabled
                   ? style.foregroundColor ?? palette.label
@@ -219,7 +221,7 @@ class GlassAndroidCheckbox extends StatelessWidget {
                 duration: const Duration(milliseconds: 260),
                 curve: Curves.easeOutBack,
                 child: Icon(
-                  CupertinoIcons.checkmark_alt,
+                  GlassAndroidTheme.of(context).icons.checkmark,
                   size: d * 0.68,
                   color: s.checkColor ?? const Color(0xFFFFFFFF),
                 ),

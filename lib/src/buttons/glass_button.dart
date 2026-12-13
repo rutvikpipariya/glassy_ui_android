@@ -458,7 +458,7 @@ class GlassAndroidBackButton extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return GlassAndroidIconButton(
-      icon: CupertinoIcons.chevron_back,
+      icon: GlassAndroidTheme.of(context).icons.back,
       semanticLabel: 'Back',
       iconSize: style?.iconSize ?? 20,
       style: style,
